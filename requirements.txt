@@ -1,0 +1,14 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+requests==2.31.0
+python-multipart==0.0.6
+websockets==12.0
+python-jose[cryptography]==3.3.0
+passlib[argon2]==1.7.4  # Changed from passlib[bcrypt]
+sqlalchemy==2.0.23
+prometheus-client==0.19.0
+redis==5.0.1
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+pandas==2.1.4
+numpy==1.24.3
